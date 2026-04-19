@@ -1,0 +1,7 @@
+{
+  "title": "Todo__NUM__",
+  "detail": "詳細説明__NUM__",
+  "dueDate": "__DUEDATE__",
+  "priority": "__PRIORITY__",
+  "completed": __COMPLETED__
+}

@@ -1,0 +1,8 @@
+$kind: http-request
+name: 新規リクエスト
+url: http://localhost:8080/todos
+method: POST
+body:
+  type: json
+  content: "{\r\n    \"title\":\"初めてのTodo\"\r\n}"
+order: 1776046664331

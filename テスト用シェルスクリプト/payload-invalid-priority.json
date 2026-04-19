@@ -1,0 +1,7 @@
+{
+  "title": "priority不正",
+  "detail": "enum test",
+  "dueDate": "2026-04-30",
+  "priority": "SUPERHIGH",
+  "completed": false
+}
